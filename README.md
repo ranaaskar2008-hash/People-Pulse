@@ -24,7 +24,16 @@ People Pulse is an HR analytics project analyzing1,470 employees to explore the 
 | ⭐️ Aya sobh galal |  Dashboard Visualization & Dashboard Development  |
 | ⭐️Habiba Ahmed Mohamed | DAX Measures & Calculations  |
 | ⭐️Farah Mohamed Ahmed |Data Cleaning, Data Preparation, Data Storage & Data Modeling|
-  
+---
+  # 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Excel | Data storage and organization |
+| Power BI | Data cleaning, transformation, analysis, and dashboards |
+| Adobe Photoshop | Editing icons and dashboard assets |
+| PowerPoint & Prezi | Presentation & Storytelling |
+
 ---
 # 🧹 Data Cleaning
 The HR data arrived with everything mixed together in a single flat file, so the first step was to inspect it and understand its structure and quality. Each column was then assigned the correct data type, and the first name and last name columns were merged into one Full Name column. The data was checked and confirmed to contain no errors, null values, or duplicate records. Finally, the flat file was split into separate tables, each focused on a single subject: Employee Master, Employee Job, Employee consumption, Employee experience, and PerformanceRating.
@@ -42,6 +51,25 @@ The cleaned tables were loaded into Power BI and organized around one central ta
 # 👨‍🏫 Instructor
 ### ENG. Mohamed Assem
  ---
+# ⏳ Project Timeline
+
+| Phase | Duration |
+|---|---|
+| 📥 Data Collection | 2 Days |
+| 🔍 Understanding the Data | 3 Days |
+| 🧹 Data Cleaning, Preparation & Merging | 3 Days |
+| 📊 DAX Measures & Calculations | 4 Days |
+| 🎨 Dashboard Design & Development | 1 Week |
+| 📖 Presentation & Storytelling | 2 Days |
+
+---
+
+# 🚀 Total Project Duration
+
+## Approximately 21 Days
+
+---
+ 
  # 📌 Final Outcome
 
 The project successfully transformed raw governmental accident reports into a complete analytical solution that includes:
