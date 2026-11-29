@@ -6,6 +6,8 @@ People Pulse is an HR analytics project analyzing1,470 employees to explore the 
 ### Excel . Power BI . Phyton . SQL 
  </div>
 
+![image alt](https://github.com/ranaaskar2008-hash/People-Pulse/blob/2b1656bf23ea017f66223020c2d44b3b96b1d76e/infographic.jpeg)
+
 ---
 # 📂Project Resources
 
