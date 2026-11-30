@@ -49,7 +49,43 @@ The cleaned tables were loaded into Power BI and organized around one central ta
  Ratings, satisfaction scores, and education levels are stored as numeric codes from 1 to 5, which are not meaningful on their own. To fix this, three lookup tables were created: RatingLevel, SatisfiedLevel, and EducationLevel. They were connected to the model with many-to-one relationships on Education, SelfRating, and JobSatisfaction, so reports show readable labels instead of numbers. The remaining rating and satisfaction columns stay numeric from 1 to 5 in the current model.
  ---
  # 📂 DAX Measures & Calculations
- To turn the People Pulse HR data into measurable insights, I wrote 27 DAX measures and stored them in a single dedicated table, organized into six folders that follow the report structure. I used CALCULATE to apply filters such as overtime and attrition status, DIVIDE to calculate rates safely, and variables (VAR) to keep complex logic like the top attrition job clear and efficient. These measures answer the key business questions: how many employees leave, who is most likely to leave, how satisfied employees are, whether training improves performance, and how pay compares across genders.
+ 
+ To turn the People Pulse HR data into measurable insights, I wrote 27 DAX measures and stored them in a single dedicated table, organized into six folders that follow the report structure. I used CALCULATE to apply filters such as overtime and attrition status, DIVIDE to calculate rates safely, and variables (VAR) to keep complex logic like the top attrition job clear and efficient. These measures answer the key business questions: how many employees leave, who is most likely to leave, how satisfied employees are, whether training improves 
+performance, and how pay compares across genders.
+---
+# 📄 Dashboard Pages
+
+| Page | Description |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+| Attrition | Shows employee attrition and the roles most affected |
+| Employee Satisfaction & Work-Life | Shows employee satisfaction and work-life balance |
+| Compensation, Career Growth & Retention | Shows salaries, promotions, and employee retention. |
+| Performance, Training & Development | Shows employee performance and training opportunities. |
+
+---
+
+# ✨ Dashboard Features
+
+✔️ Interactive Filters & Slicers  
+✔️ conditional formatting
+✔️ Interactive Navigation  
+✔️ KPI Cards  
+✔️ Tooltips for Important Charts 
+---
+# 📖 Presentation & Storytelling
+
+The final presentation was created using **PowerPoint** and focused on:
+
+- Problem Explanation
+- Key Insights
+- Dashboard Storytelling
+- Forecasting Results
+- Recommendations
+
+---
 # 👨‍🏫 Instructor
 ### ENG. Mohamed Assem
  ---
