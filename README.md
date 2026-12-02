@@ -57,9 +57,9 @@ performance, and how pay compares across genders.
 
 | Page | Description |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Introduction | Welcomes the viewer with the People Pulse cover, its objectives and key questions, and a button that leads to the dashboard. |
+| Overview | Summarizes the workforce with five KPIs, headcount by department and job role, average job satisfaction, and a gender and education table. |
+| Workplace Demographics & Profile | Shows employees by gender, ethnicity, marital status and age group, plus distance from home, overtime and attrition. |
 | Attrition | Shows employee attrition and the roles most affected |
 | Employee Satisfaction & Work-Life | Shows employee satisfaction and work-life balance |
 | Compensation, Career Growth & Retention | Shows salaries, promotions, and employee retention. |
