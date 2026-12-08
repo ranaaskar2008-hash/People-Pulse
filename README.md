@@ -3,7 +3,7 @@
 # People-Pulse📊📈
 People Pulse is an HR analytics project analyzing1,470 employees to explore the relationships between training,education,experience, satisfaction, work-life balance, and performance. Using SQL, Python, Excel, Power Query, DAX, and Power BI, we will create an interactive dashboard with KPIs, workforce insights, segmentation, and actionable findings.
 
-### Excel . Power BI . Phyton . SQL 
+### Excel . Power BI . Prezi . Power Point
  </div>
 
 ![image alt](https://github.com/ranaaskar2008-hash/People-Pulse/blob/2b1656bf23ea017f66223020c2d44b3b96b1d76e/infographic.jpeg)
@@ -35,8 +35,78 @@ People Pulse is an HR analytics project analyzing1,470 employees to explore the 
 | Power BI | Data cleaning, transformation, analysis, and dashboards |
 | Adobe Photoshop | Editing icons and dashboard assets |
 | PowerPoint & Prezi | Presentation & Storytelling |
+---
+# KPIs
+  # Overview
+  
+⚫TOTAL EMPLOYEES
+
+⚫ATTRITION COUNT
+
+⚫ATTRITION RATE %
+
+⚫AVERAGE AGE
+
+⚫AVERAGE SALARY
+
+# Workplace Demographics & profile
+
+⚫Avg Distance From Home
+
+⚫Overtime Employees %
+
+⚫Attrition Rate %
+
+# Attrition 
+
+⚫Avg Years at Company - Stayed
+
+⚫Attrition Rate % - No OverTime
+
+⚫Avg Age - Left
+
+⚫Attrition Rate % - OverTime
+
+⚫Avg Years at Company - Left
+
+⚫Top Attrition Job
+
+# Employee Satisfaction & Work-Life
+
+⚫Avg Environment Satisfaction
+
+⚫Avg Job Satisfaction
+
+⚫Avg Relationship Satisfaction
+
+⚫Avg Work Life Balance
+
+# Performance, Training & Development
+
+⚫Avg Manager Rating
+
+⚫Avg Self Rating
+
+⚫Manager Rating Training Benefit %
+
+⚫Self Rating Training Benefit %
+
+⚫Training Participation Rate
+
+# Compensation, Career Growth & Retention
+
+⚫Avg Salary - Female
+
+⚫Avg Salary - Male
+
+⚫Avg Years Since Last Promotion
+
+⚫Avg Years at Company
+
+⚫Gender Pay Gap %
 
 ---
+## Work Plan
 # 🧹 Data Cleaning
 The HR data arrived with everything mixed together in a single flat file, so the first step was to inspect it and understand its structure and quality. Each column was then assigned the correct data type, and the first name and last name columns were merged into one Full Name column. The data was checked and confirmed to contain no errors, null values, or duplicate records. Finally, the flat file was split into separate tables, each focused on a single subject: Employee Master, Employee Job, Employee consumption, Employee experience, and PerformanceRating.
 
