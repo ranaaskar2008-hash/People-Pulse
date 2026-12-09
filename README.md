@@ -112,11 +112,7 @@ Nine tables were imported from six Excel workbooks using Power Query. Every tabl
 
 ---
 # 🔗 Data Modeling (1): 
-The model links the tables through 11 relationships, 7 active and 4 inactive. Employee consumption acts as the hub, and the other employee tables connect to it with one-to-one relationships filtering in both directions, so a slicer on any attribute reaches every table without double counting. PerformanceRating stays separate as the many-side table because each employee has about 5.2 reviews. It connects to the shared lookup tables (RatingLevel and SatisfiedLevel), and its link to the employee hub is inactive, switched on inside each measure with USERELATIONSHIP. All 27 DAX measures sit in one Measures_ table, grouped in six display folders that match the report pages. The model produces an attrition rate of 16.1%, rising to 30.5% for employees working overtime against 10.4% for those who do not
-
----
-# 🔗 Data Modeling (2): Lookup Tables
- Ratings, satisfaction scores, and education levels are stored as numeric codes from 1 to 5, which are not meaningful on their own. To fix this, three lookup tables were created: RatingLevel, SatisfiedLevel, and EducationLevel. They were connected to the model with many-to-one relationships on Education, SelfRating, and JobSatisfaction, so reports show readable labels instead of numbers. The remaining rating and satisfaction columns stay numeric from 1 to 5 in the current model.
+The model links the tables through 11 relationships, 7 active and 4 inactive. Employee consumption acts as the hub, and the other employee tables connect to it with one-to-one relationships filtering in both directions, so a slicer on any attribute reaches every table without double counting. PerformanceRating stays separate as the many-side table because each employee has about 5.2 reviews. It connects to the shared lookup tables (RatingLevel and SatisfiedLevel), and its link to the employee hub is inactive, switched on inside each measure with USERELATIONSHIP. All 27 DAX measures sit in one Measures_ table, grouped in six display folders that match the report pages. The model produces an attrition rate of 16.1%, rising to 30.5% for employees working overtime against 10.4% for those who do not.
  ---
  # 📂 DAX Measures & Calculations
  
